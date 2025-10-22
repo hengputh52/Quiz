@@ -1,0 +1,92 @@
+[
+    {
+        "id": "9fe4abc2-351e-4c85-9e72-fc79e0434867",
+        "playerName": "heng",
+        "quizId": "7297db33-d8e6-4cdf-888a-7bf03e7985e4",
+        "answers": [
+            {
+                "id": "aba24212-032c-42fe-8189-6db88a3949b2",
+                "questionId": "q1",
+                "answerChoice": "Paris"
+            },
+            {
+                "id": "80cb7220-e4e0-402e-9a5d-abf0f76198f5",
+                "questionId": "q2",
+                "answerChoice": "4"
+            }
+        ],
+        "score": 60
+    },
+    {
+        "id": "0e6c341b-0e49-4226-a4a6-950915f8bee9",
+        "playerName": "meng",
+        "quizId": "7297db33-d8e6-4cdf-888a-7bf03e7985e4",
+        "answers": [
+            {
+                "id": "cd8aa2ba-3b63-47bc-90ac-39a0fb1296a8",
+                "questionId": "q1",
+                "answerChoice": "f"
+            },
+            {
+                "id": "8673aa5a-f1b0-4ced-a577-3053f4b5b2b3",
+                "questionId": "q2",
+                "answerChoice": "d"
+            }
+        ],
+        "score": 0
+    },
+    {
+        "id": "6782d2ea-a275-42a0-96cc-f4eb7e7553dc",
+        "playerName": "heng",
+        "quizId": "7297db33-d8e6-4cdf-888a-7bf03e7985e4",
+        "answers": [
+            {
+                "id": "6108b81e-0fb3-41af-80ea-f3c53d612f4e",
+                "questionId": "q1",
+                "answerChoice": "Paris"
+            },
+            {
+                "id": "0e21e49d-ee5a-4e19-83dc-cfee41f1afb2",
+                "questionId": "q2",
+                "answerChoice": "4"
+            }
+        ],
+        "score": 60
+    },
+    {
+        "id": "d88183f8-5367-4974-9514-84c1aad89ff3",
+        "playerName": "meng",
+        "quizId": "7297db33-d8e6-4cdf-888a-7bf03e7985e4",
+        "answers": [
+            {
+                "id": "5c04ced1-a2fb-4883-97fb-13eb3ca63d5a",
+                "questionId": "q1",
+                "answerChoice": "f"
+            },
+            {
+                "id": "2c33149a-227b-44f5-8753-1fa1a9e65cbe",
+                "questionId": "q2",
+                "answerChoice": "d"
+            }
+        ],
+        "score": 0
+    },
+    {
+        "id": "f5b3a6fa-2199-4ec5-af7b-d7e4b6c9342b",
+        "playerName": "lang",
+        "quizId": "a3374b5b-7171-46fc-b153-2d526336c521",
+        "answers": [
+            {
+                "id": "7516b448-f79a-4218-9cdc-89f2d88a5f4b",
+                "questionId": "q1",
+                "answerChoice": "Paris"
+            },
+            {
+                "id": "1765868e-ff3e-4b73-89a2-baeeafd39ef5",
+                "questionId": "q2",
+                "answerChoice": "4"
+            }
+        ],
+        "score": 60
+    }
+]
