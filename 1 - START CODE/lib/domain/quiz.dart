@@ -1,6 +1,9 @@
+import 'dart:io';
 import 'package:uuid/uuid.dart';
 import 'package:my_first_project/domain/question.dart';
 import 'package:my_first_project/domain/submission.dart';
+import 'package:my_first_project/domain/player.dart';
+
 
 var uuid = Uuid();
 
@@ -14,6 +17,10 @@ class Quiz {
   /// Add a submission for this quiz
   void addSubmission(Submission submission) {
     submissions.add(submission);
+  }
+  void addPlayer(Player player)
+  {
+    
   }
 
   /// Retrieve a question by its ID safely (returns null if not found)

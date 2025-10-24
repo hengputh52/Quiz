@@ -2,6 +2,9 @@ import 'package:uuid/uuid.dart';
 import 'package:my_first_project/domain/question.dart';
 import 'package:my_first_project/domain/answer.dart';
 
+
+
+
 var uuid = Uuid();
 
 class Submission {
@@ -18,6 +21,7 @@ class Submission {
     required this.answers,this.score = 0
   }) : id = id ?? uuid.v4();
 
+ 
   /// Calculate total score (sum of points for correct answers)
   int calculateScore(List<Question> allQuestions) {
     score = 0;

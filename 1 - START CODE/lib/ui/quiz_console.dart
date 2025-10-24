@@ -29,7 +29,7 @@ class QuizConsole {
 
       // Go through each question
       for (var question in quiz.questions) {
-        print('Question: ${question.title}');
+        print('Question: ${question.title} - ${question.point}');
         print('Choices: ${question.choices}');
         stdout.write('Your answer: ');
         String? userInput = stdin.readLineSync();
